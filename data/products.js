@@ -1,67 +1,67 @@
 // Productos ganadores de la semana. La tarea automática semanal edita este
 // archivo (no el HTML) para actualizar el contenido.
-module.exports.weekLabel = { es: "Semana del 2 de noviembre de 2026", en: "Week of November 2, 2026" };
+module.exports.weekLabel = { es: "Semana del 9 de noviembre de 2026", en: "Week of November 9, 2026" };
 
 module.exports.products = [
   {
     id: "sunset-lamp",
     image: "/images/products/sunset-lamp.jpg",
     tag: { es: "Decoración", en: "Home decor" },
-    name: { es: "Lámpara de proyección de atardecer (Sunset Lamp)", en: "Sunset projection lamp" },
+    name: { es: "Lámpara de proyección de atardecer con rediseño Cyberpunk/Bauhaus", en: "Sunset projection lamp (Cyberpunk/Bauhaus redesign)" },
     signal: { es: "🔥 Tendencia en alza", en: "🔥 Rising trend" },
     reason: {
-      es: "De cara al Black Friday, medios de decoración como Yanko Design e Ideal Home vuelven a destacar la lámpara sunset -incluida su nueva versión con estética Cyberpunk/Bauhaus- como uno de los artículos de iluminación más buscados gracias a su circulación constante en TikTok.",
-      en: "Ahead of Black Friday, home-decor outlets like Yanko Design and Ideal Home are again spotlighting the sunset lamp - including its new Cyberpunk/Bauhaus redesign - as one of the most-searched lighting picks thanks to its steady rotation through TikTok feeds.",
+      es: "Yanko Design sigue cubriendo las nuevas versiones rediseñadas de la lámpara sunset, mientras tiendas de iluminación como Monulo señalan que los compradores con gusto por el diseño están pasando de los proyectores portátiles baratos a versiones fijas de pared, impulsados por su circulación constante en TikTok.",
+      en: "Yanko Design keeps covering redesigned takes on the viral sunset lamp, while lighting retailers like Monulo note that design-conscious shoppers are moving from cheap portable projectors to permanent wall fixtures, fueled by its steady rotation through TikTok feeds.",
     },
-    query: "sunset projection lamp",
+    query: "sunset projection lamp bedroom decor",
   },
   {
     id: "mini-projector",
     image: "/images/products/mini-projector.jpg",
     tag: { es: "Entretenimiento", en: "Entertainment" },
-    name: { es: "Mini proyector portátil para la tendencia de la \"ventana falsa\"", en: "Mini portable projector for the 'fake window' trend" },
-    signal: { es: "📈 Tracción creciente", en: "📈 Growing traction" },
+    name: { es: "Mini proyector LED portátil estilo \"pico projector\"", en: "Mini pico-style LED portable projector" },
+    signal: { es: "🔥 Tendencia en alza", en: "🔥 Rising trend" },
     reason: {
-      es: "Yahoo Life recoge la tendencia \"fake window\" de TikTok: creadores proyectan paisajes sobre una pared lisa del dormitorio con mini proyectores económicos como el PVO YG300 Pro, convirtiendo cualquier habitación sin ventanas en contenido viral.",
-      en: "Yahoo Life covers TikTok's 'fake window' trend: creators project scenic views onto a blank bedroom wall with budget mini projectors like the PVO YG300 Pro, turning any windowless room into viral content.",
+      es: "El medio británico Joe.co.uk describe un mini proyector económico como una \"sensación viral en TikTok\" porque simula una pantalla de 90 pulgadas en cualquier pared, alimentando la tendencia de transformar dormitorios en salas de cine improvisadas.",
+      en: "UK outlet Joe.co.uk describes a budget mini projector as a 'viral TikTok sensation' because it mimics a 90-inch screen on any wall, fueling the trend of turning bedrooms into makeshift home cinemas.",
     },
-    query: "mini portable projector bedroom wall",
+    query: "mini LED pico projector portable",
   },
   {
     id: "spice-rack",
     image: "/images/products/spice-rack.jpg",
     tag: { es: "Cocina y hogar", en: "Kitchen & home" },
-    name: { es: "Carrito organizador giratorio para despensa", en: "Rotating pantry storage cart" },
-    signal: { es: "🔥 Tendencia en alza", en: "🔥 Rising trend" },
+    name: { es: "Organizador giratorio de 360° para armario y despensa", en: "360° rotating cabinet & pantry organizer" },
+    signal: { es: "📈 Tracción creciente", en: "📈 Growing traction" },
     reason: {
-      es: "CBS News describe un carrito giratorio de almacenaje de cocina como un producto \"viral de TikTok\" que vuelve a agotarse en cada gran venta: los usuarios destacan que resuelve la falta de espacio de forma muy visual, con una valoración de 4,2 sobre 5 en Amazon.",
-      en: "CBS News describes a rotating kitchen storage cart as a repeat 'TikTok-viral' item that keeps selling out around major sales events, with shoppers praising how visually it solves tight kitchen storage - it holds a 4.2-out-of-5 rating on Amazon.",
+      es: "Un reportaje de OSMOZ sobre \"12 organizadores de Amazon de los que TikTok no para de hablar\" y un análisis de Livingetc coinciden en señalar los organizadores giratorios de cocina como la compra de almacenaje más comentada, mientras Fox News ya documentó que los vídeos con el hashtag #lazysusan acumulan millones de visualizaciones.",
+      en: "An OSMOZ roundup on '12 Amazon organizers TikTok won't stop talking about' and a Livingetc trend piece both call rotating kitchen organizers the most talked-about storage buy, while Fox News has reported that #lazysusan videos have racked up millions of views.",
     },
-    query: "rotating kitchen storage cart wheels",
+    query: "rotating countertop spice organizer",
   },
   {
     id: "retro-sunglasses",
     image: "/images/products/retro-sunglasses.jpg",
     tag: { es: "Moda y lifestyle", en: "Fashion & lifestyle" },
-    name: { es: "Gafas de sol retro de montura cuadrada", en: "Retro square-frame sunglasses" },
+    name: { es: "Gafas de sol retro estilo años 90 (montura rectangular/ovalada)", en: "90s-style retro sunglasses (rectangular/oval frames)" },
     signal: { es: "🔥 Tendencia en alza", en: "🔥 Rising trend" },
     reason: {
-      es: "Según Paris Select Book, la estética años 90 -con monturas cuadradas y angulares- está invadiendo tanto las pasarelas como TikTok en 2026, con creadores de moda impulsando el regreso de este estilo nostálgico.",
-      en: "According to Paris Select Book, 90s-style eyewear - square, angular frames - is taking over both runways and TikTok in 2026, with fashion creators driving the comeback of this nostalgic look.",
+      es: "Paris Select Book informa de que \"las gafas de los 90 están invadiendo las pasarelas\" en 2026, y el blog de la marca Mouqy destaca las monturas redondas y retro-chic entre las estéticas que más impulsa TikTok esta temporada.",
+      en: "Paris Select Book reports that '90s sunglasses are invading the catwalks' in 2026, and eyewear brand Mouqy's blog highlights round, retro-chic frames among the aesthetics TikTok is pushing hardest this season.",
     },
-    query: "retro square frame sunglasses",
+    query: "retro square sunglasses women",
   },
   {
     id: "thermal-container",
     image: "/images/products/thermal-container.jpg",
     tag: { es: "Cocina y tech", en: "Kitchen tech" },
-    name: { es: "Fiambrera eléctrica calienta-comida recargable", en: "Rechargeable electric food warmer lunch box" },
+    name: { es: "Fiambrera eléctrica calienta-comida sin cable", en: "Cordless electric food warmer lunch box" },
     signal: { es: "📈 Tracción creciente", en: "📈 Growing traction" },
     reason: {
-      es: "Yahoo Life sigue documentando el auge de la fiambrera eléctrica en TikTok, con creadoras como @lifewithashleyann mostrando cómo calientan comidas completas en la oficina; los nuevos modelos recargables con batería de 8.000 mAh confirman que la categoría sigue activa en 2026.",
-      en: "Yahoo Life keeps documenting the electric lunchbox boom on TikTok, with creators like @lifewithashleyann showing how they heat full meals at the office; new rechargeable 8,000 mAh battery models confirm the category is still going strong in 2026.",
+      es: "Yahoo recoge cómo la creadora Ashley Sampson sigue viralizando el uso de la fiambrera eléctrica para preparar comidas calientes para su marido, y un análisis de mercado de Accio apunta a que algunos modelos económicos acumulan reportes de más de un millón de unidades vendidas, aunque esa cifra no está confirmada directamente por TikTok Shop.",
+      en: "Yahoo covers how creator Ashley Sampson keeps going viral for using an electric lunch box to prep hot meals for her husband, and a market analysis from Accio points to some budget models with reported sales above a million units - though that figure isn't confirmed directly by TikTok Shop.",
     },
-    query: "rechargeable electric lunch box warmer",
+    query: "cordless electric heated lunch box",
   },
   {
     id: "power-bank",
@@ -70,10 +70,10 @@ module.exports.products = [
     name: { es: "Power bank magnético inalámbrico", en: "Magnetic wireless power bank" },
     signal: { es: "🛒 Más de 240.000 unidades vendidas", en: "🛒 240,000+ units sold" },
     reason: {
-      es: "Según EchoTik, este power bank magnético inalámbrico se ha convertido en bestseller de TikTok Shop, con más de 240.000 unidades vendidas en 10 meses; un único vídeo de un creador llegó a generar 20.000 ventas por sí solo.",
-      en: "According to EchoTik, this magnetic wireless power bank has become a TikTok Shop bestseller, selling over 240,000 units in 10 months - a single creator video alone drove 20,000 of those sales.",
+      es: "Según el blog de EchoTik, este power bank magnético inalámbrico se consolida como el bestseller número uno de TikTok Shop, con más de 240.000 unidades vendidas en 10 meses y un único vídeo de un creador que generó 20.000 ventas por sí solo.",
+      en: "According to EchoTik's blog, this magnetic wireless power bank remains TikTok Shop's number-one bestseller, with more than 240,000 units sold in 10 months - including one single creator video that drove 20,000 of those sales on its own.",
     },
-    query: "magnetic wireless power bank",
+    query: "magnetic magsafe wireless power bank",
   },
   {
     id: "eye-cream-stick",
@@ -82,8 +82,8 @@ module.exports.products = [
     name: { es: "Stick exfoliante de ácido glicólico", en: "Glycolic acid exfoliating stick" },
     signal: { es: "🔥 Tendencia en alza", en: "🔥 Rising trend" },
     reason: {
-      es: "El ácido glicólico vuelve a dispararse en 2026 de la mano de la rutina \"skin cycling\": varios retailers de belleza señalan el formato en stick, fácil de aplicar y mostrar en cámara, como uno de los activos que más protagonismo gana en el contenido de skincare en TikTok.",
-      en: "Glycolic acid is surging again in 2026 alongside the 'skin cycling' routine trend: beauty retailers point to the stick format - quick to apply and easy to show on camera - as one of the ingredients gaining the most traction in TikTok skincare content.",
+      es: "The INKEY List sigue siendo el nombre que más se repite en la tendencia de TikTok de usar sticks de ácido glicólico como exfoliante de aplicación rápida; Today.com y PureWow han cubierto la fiebre, aunque los dermatólogos citados se muestran escépticos sobre usarlo también como desodorante.",
+      en: "The INKEY List remains the name that keeps coming up in TikTok's trend of using glycolic acid sticks as a quick-swipe exfoliant; Today.com and PureWow have covered the craze, though the dermatologists quoted stay skeptical about also using it as a deodorant.",
     },
     query: "glycolic acid exfoliating stick",
   },
@@ -91,12 +91,12 @@ module.exports.products = [
     id: "creator-mount",
     image: "/images/products/creator-mount.jpg",
     tag: { es: "Creación de contenido", en: "Content creation" },
-    name: { es: "Aro de luz LED con soporte cenital para móvil", en: "LED ring light with overhead phone mount" },
+    name: { es: "Aro de luz LED de 18 pulgadas con soporte y trípode para móvil", en: "18-inch LED ring light with phone mount & tripod" },
     signal: { es: "📈 Tracción creciente", en: "📈 Growing traction" },
     reason: {
-      es: "Las guías de equipamiento para creadores de 2026 siguen recomendando los aros de luz LED con brazo de soporte cenital para el móvil: eliminan las sombras del brazo y facilitan las tomas cenitales típicas de tutoriales de maquillaje y unboxings en TikTok.",
-      en: "2026 creator-gear guides keep recommending LED ring lights with an overhead phone-mount arm: they remove arm shadows and make the top-down shots common in TikTok makeup tutorials and unboxings much easier to capture.",
+      es: "Varias guías de equipamiento para creadores de 2026 coinciden en que el aro de luz LED de 18 pulgadas combinado con un soporte ajustable y trípode para el móvil es el montaje más recomendado para grabar en TikTok, tanto de pie como sentado.",
+      en: "Several 2026 creator-gear buying guides converge on the 18-inch LED ring light paired with an adjustable phone mount and tripod as the most recommended TikTok filming setup, for both seated and standing shots.",
     },
-    query: "LED ring light overhead phone mount",
+    query: "18 inch LED ring light tripod",
   },
 ];

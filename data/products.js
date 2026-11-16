@@ -1,6 +1,6 @@
 // Productos ganadores de la semana. La tarea automática semanal edita este
 // archivo (no el HTML) para actualizar el contenido.
-module.exports.weekLabel = { es: "Semana del 9 de noviembre de 2026", en: "Week of November 9, 2026" };
+module.exports.weekLabel = { es: "Semana del 16 de noviembre de 2026", en: "Week of November 16, 2026" };
 
 module.exports.products = [
   {
@@ -10,8 +10,8 @@ module.exports.products = [
     name: { es: "Lámpara de proyección de atardecer con rediseño Cyberpunk/Bauhaus", en: "Sunset projection lamp (Cyberpunk/Bauhaus redesign)" },
     signal: { es: "🔥 Tendencia en alza", en: "🔥 Rising trend" },
     reason: {
-      es: "Yanko Design sigue cubriendo las nuevas versiones rediseñadas de la lámpara sunset, mientras tiendas de iluminación como Monulo señalan que los compradores con gusto por el diseño están pasando de los proyectores portátiles baratos a versiones fijas de pared, impulsados por su circulación constante en TikTok.",
-      en: "Yanko Design keeps covering redesigned takes on the viral sunset lamp, while lighting retailers like Monulo note that design-conscious shoppers are moving from cheap portable projectors to permanent wall fixtures, fueled by its steady rotation through TikTok feeds.",
+      es: "Monulo, una tienda de iluminación, sigue advirtiendo de que los proyectores portátiles baratos se recalientan, acumulan cables sueltos y parecen un juguete apagados, lo que empuja a los compradores con más gusto por el diseño hacia versiones fijas de pared; EchoTik señala además que la tendencia más amplia de iluminación ambiental sigue activa en 2026, con nuevas luces nocturnas LED haciéndose virales en otros mercados.",
+      en: "Lighting retailer Monulo keeps warning that cheap portable sunset projectors overheat, trail loose cords and look like a toy once switched off, pushing design-conscious shoppers toward permanent wall fixtures instead; EchoTik also notes the broader mood-lighting trend is still active in 2026, with new LED night lights going viral in other markets.",
     },
     query: "sunset projection lamp bedroom decor",
   },
@@ -20,10 +20,10 @@ module.exports.products = [
     image: "/images/products/mini-projector.jpg",
     tag: { es: "Entretenimiento", en: "Entertainment" },
     name: { es: "Mini proyector LED portátil estilo \"pico projector\"", en: "Mini pico-style LED portable projector" },
-    signal: { es: "🔥 Tendencia en alza", en: "🔥 Rising trend" },
+    signal: { es: "📈 Tracción creciente", en: "📈 Growing traction" },
     reason: {
-      es: "El medio británico Joe.co.uk describe un mini proyector económico como una \"sensación viral en TikTok\" porque simula una pantalla de 90 pulgadas en cualquier pared, alimentando la tendencia de transformar dormitorios en salas de cine improvisadas.",
-      en: "UK outlet Joe.co.uk describes a budget mini projector as a 'viral TikTok sensation' because it mimics a 90-inch screen on any wall, fueling the trend of turning bedrooms into makeshift home cinemas.",
+      es: "Un modelo económico de Kmart se agotó en Australia tras extenderse por TikTok e Instagram, BGR documenta que un único vídeo viral del creador Nam Pham acumuló más de 2,3 millones de visualizaciones en su primera semana señalando modelos como el PVO YG300 Pro y el Elephas, y Tom's Guide relata cómo un comprador optó por un mini proyector para su dormitorio en lugar de un televisor tras verlo en TikTok.",
+      en: "A budget Kmart projector sold out in Australia after spreading across TikTok and Instagram, BGR reports that a single viral video from creator Nam Pham racked up more than 2.3 million views in its first week while spotlighting models like the PVO YG300 Pro and Elephas, and Tom's Guide describes a buyer who chose a mini projector for their bedroom instead of a TV after seeing it on TikTok.",
     },
     query: "mini LED pico projector portable",
   },
@@ -34,8 +34,8 @@ module.exports.products = [
     name: { es: "Organizador giratorio de 360° para armario y despensa", en: "360° rotating cabinet & pantry organizer" },
     signal: { es: "📈 Tracción creciente", en: "📈 Growing traction" },
     reason: {
-      es: "Un reportaje de OSMOZ sobre \"12 organizadores de Amazon de los que TikTok no para de hablar\" y un análisis de Livingetc coinciden en señalar los organizadores giratorios de cocina como la compra de almacenaje más comentada, mientras Fox News ya documentó que los vídeos con el hashtag #lazysusan acumulan millones de visualizaciones.",
-      en: "An OSMOZ roundup on '12 Amazon organizers TikTok won't stop talking about' and a Livingetc trend piece both call rotating kitchen organizers the most talked-about storage buy, while Fox News has reported that #lazysusan videos have racked up millions of views.",
+      es: "Fox News sigue informando de que los vídeos bajo el hashtag #lazysusan acumulan millones de visualizaciones, Livingetc describe un organizador giratorio para la nevera como \"la compra de cocina más comentada del momento\", y Apartment Therapy documenta cómo las versiones económicas -desde Dollar Tree hasta HomeGoods- siguen siendo furor entre quienes buscan ordenar armarios y neveras.",
+      en: "Fox News continues to report that videos under the #lazysusan hashtag have racked up millions of views, Livingetc calls a rotating fridge organizer 'the hottest kitchen buy right now,' and Apartment Therapy documents how budget versions - from Dollar Tree to HomeGoods - remain a craze among people organizing cabinets and fridges.",
     },
     query: "rotating countertop spice organizer",
   },
@@ -46,10 +46,10 @@ module.exports.products = [
     name: { es: "Gafas de sol retro estilo años 90 (montura rectangular/ovalada)", en: "90s-style retro sunglasses (rectangular/oval frames)" },
     signal: { es: "🔥 Tendencia en alza", en: "🔥 Rising trend" },
     reason: {
-      es: "Paris Select Book informa de que \"las gafas de los 90 están invadiendo las pasarelas\" en 2026, y el blog de la marca Mouqy destaca las monturas redondas y retro-chic entre las estéticas que más impulsa TikTok esta temporada.",
-      en: "Paris Select Book reports that '90s sunglasses are invading the catwalks' in 2026, and eyewear brand Mouqy's blog highlights round, retro-chic frames among the aesthetics TikTok is pushing hardest this season.",
+      es: "Paris Select Book confirma que \"las gafas de los 90 invaden las pasarelas\" en 2026, con las monturas ovaladas finas como la silueta que define el regreso al estilo de Carolyn Bessette, mientras Le Specs y AOL documentan cómo esa misma estética ovalada y rectangular se ha extendido de las redes sociales a las tiendas; otras marcas apuntan en cambio a los escudos y las monturas oversized como la competencia más ruidosa de la temporada.",
+      en: "Paris Select Book confirms '90s sunglasses are invading catwalks' in 2026, with slim oval frames as the defining silhouette of the Carolyn Bessette-style revival, while Le Specs and AOL both document how that same oval and rectangular look has spread from social feeds to stores; other brands point instead to shield and oversized frames as the loudest competing look this season.",
     },
-    query: "retro square sunglasses women",
+    query: "retro oval sunglasses women",
   },
   {
     id: "thermal-container",
@@ -58,8 +58,8 @@ module.exports.products = [
     name: { es: "Fiambrera eléctrica calienta-comida sin cable", en: "Cordless electric food warmer lunch box" },
     signal: { es: "📈 Tracción creciente", en: "📈 Growing traction" },
     reason: {
-      es: "Yahoo recoge cómo la creadora Ashley Sampson sigue viralizando el uso de la fiambrera eléctrica para preparar comidas calientes para su marido, y un análisis de mercado de Accio apunta a que algunos modelos económicos acumulan reportes de más de un millón de unidades vendidas, aunque esa cifra no está confirmada directamente por TikTok Shop.",
-      en: "Yahoo covers how creator Ashley Sampson keeps going viral for using an electric lunch box to prep hot meals for her husband, and a market analysis from Accio points to some budget models with reported sales above a million units - though that figure isn't confirmed directly by TikTok Shop.",
+      es: "Yahoo y AOL siguen cubriendo el auge de la fiambrera eléctrica sin cable como gadget \"de moda en TikTok\" para recalentar o incluso cocinar comidas sobre la marcha, con modelos como EAST OAK y MPOW citados repetidamente como superventas por su batería de gran capacidad y temporizador programable, aunque las cifras de ventas que aparecen en las fichas de producto siguen siendo de miles de unidades por listado, no confirmadas de forma independiente.",
+      en: "Yahoo and AOL keep covering the rise of the cordless electric lunch box as a 'trending on TikTok' gadget for reheating or even cooking meals on the go, with models like the EAST OAK and MPOW repeatedly cited as bestsellers for their large-capacity batteries and programmable timers, though the sales figures showing up on individual listings remain in the thousands of units per listing, not independently confirmed.",
     },
     query: "cordless electric heated lunch box",
   },
@@ -68,10 +68,10 @@ module.exports.products = [
     image: "/images/products/power-bank.jpg",
     tag: { es: "Gadgets y viaje", en: "Gadgets & travel" },
     name: { es: "Power bank magnético inalámbrico", en: "Magnetic wireless power bank" },
-    signal: { es: "🛒 Más de 240.000 unidades vendidas", en: "🛒 240,000+ units sold" },
+    signal: { es: "🛒 Más de 365.000 unidades vendidas", en: "🛒 365,000+ units sold" },
     reason: {
-      es: "Según el blog de EchoTik, este power bank magnético inalámbrico se consolida como el bestseller número uno de TikTok Shop, con más de 240.000 unidades vendidas en 10 meses y un único vídeo de un creador que generó 20.000 ventas por sí solo.",
-      en: "According to EchoTik's blog, this magnetic wireless power bank remains TikTok Shop's number-one bestseller, with more than 240,000 units sold in 10 months - including one single creator video that drove 20,000 of those sales on its own.",
+      es: "Según el blog de EchoTik, este power bank magnético inalámbrico ha superado ya las 365.000 unidades vendidas en unos 10 meses y los 4,77 millones de dólares en GMV, con más de 3.500 creadores implicados en su promoción y un único vídeo que por sí solo generó 20.000 ventas; es una cifra autodeclarada por una empresa de herramientas para vendedores, así que conviene tratarla como no verificada de forma independiente.",
+      en: "According to EchoTik's blog, this magnetic wireless power bank has now topped 365,000 units sold in about 10 months and $4.77 million in GMV, with more than 3,500 creators involved in promoting it and a single video that drove 20,000 sales on its own; this is a self-reported figure from a seller-tools company, so it's worth treating as unverified independently.",
     },
     query: "magnetic magsafe wireless power bank",
   },
@@ -79,11 +79,11 @@ module.exports.products = [
     id: "eye-cream-stick",
     image: "/images/products/eye-cream-stick.jpg",
     tag: { es: "Belleza", en: "Beauty" },
-    name: { es: "Stick exfoliante de ácido glicólico", en: "Glycolic acid exfoliating stick" },
+    name: { es: "Stick corporal exfoliante de ácido glicólico", en: "Glycolic acid exfoliating body stick" },
     signal: { es: "🔥 Tendencia en alza", en: "🔥 Rising trend" },
     reason: {
-      es: "The INKEY List sigue siendo el nombre que más se repite en la tendencia de TikTok de usar sticks de ácido glicólico como exfoliante de aplicación rápida; Today.com y PureWow han cubierto la fiebre, aunque los dermatólogos citados se muestran escépticos sobre usarlo también como desodorante.",
-      en: "The INKEY List remains the name that keeps coming up in TikTok's trend of using glycolic acid sticks as a quick-swipe exfoliant; Today.com and PureWow have covered the craze, though the dermatologists quoted stay skeptical about also using it as a deodorant.",
+      es: "The INKEY List sigue promocionando su Glycolic Acid Exfoliating Body Stick (45g, con 7% de ácido glicólico y salicílico) como su producto \"viral en TikTok\" para bultos de queratosis pilar y pelos encarnados, y New Beauty recoge declaraciones de la propia marca asegurando que \"literalmente se ha vuelto viral en TikTok\"; las valoraciones de usuarios rondan el 4,3 sobre 5, con reseñas mixtas sobre su eficacia real.",
+      en: "The INKEY List keeps marketing its Glycolic Acid Exfoliating Body Stick (45g, 7% glycolic and salicylic acid) as its 'TikTok viral' product for keratosis pilaris bumps and ingrown hairs, and New Beauty quotes the brand itself saying it has 'literally gone viral on TikTok'; user ratings sit around 4.3 out of 5, with mixed reviews on how well it actually works.",
     },
     query: "glycolic acid exfoliating stick",
   },
@@ -94,8 +94,8 @@ module.exports.products = [
     name: { es: "Aro de luz LED de 18 pulgadas con soporte y trípode para móvil", en: "18-inch LED ring light with phone mount & tripod" },
     signal: { es: "📈 Tracción creciente", en: "📈 Growing traction" },
     reason: {
-      es: "Varias guías de equipamiento para creadores de 2026 coinciden en que el aro de luz LED de 18 pulgadas combinado con un soporte ajustable y trípode para el móvil es el montaje más recomendado para grabar en TikTok, tanto de pie como sentado.",
-      en: "Several 2026 creator-gear buying guides converge on the 18-inch LED ring light paired with an adjustable phone mount and tripod as the most recommended TikTok filming setup, for both seated and standing shots.",
+      es: "Varias guías de equipamiento para creadores de 2026 coinciden en que un aro de luz LED de 18 pulgadas combinado con una luz de acento RGB y un micrófono inalámbrico forma el montaje más recomendado para grabar en TikTok, con kits de entrada desde 65-80 dólares y versiones más completas entre 155 y 170 dólares.",
+      en: "Several 2026 creator-gear guides converge on an 18-inch LED ring light paired with an RGB accent light and a wireless mic as the most recommended TikTok filming setup, with starter kits running $65-80 and more complete versions landing between $155 and $170.",
     },
     query: "18 inch LED ring light tripod",
   },

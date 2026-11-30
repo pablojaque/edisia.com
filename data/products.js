@@ -1,6 +1,6 @@
 // Productos ganadores de la semana. La tarea automática semanal edita este
 // archivo (no el HTML) para actualizar el contenido.
-module.exports.weekLabel = { es: "Semana del 23 de noviembre de 2026", en: "Week of November 23, 2026" };
+module.exports.weekLabel = { es: "Semana del 30 de noviembre de 2026", en: "Week of November 30, 2026" };
 
 module.exports.products = [
   {
@@ -10,8 +10,8 @@ module.exports.products = [
     name: { es: "Lámpara de proyección de atardecer con rediseño Cyberpunk/Bauhaus", en: "Sunset projection lamp (Cyberpunk/Bauhaus redesign)" },
     signal: { es: "🔥 Tendencia en alza", en: "🔥 Rising trend" },
     reason: {
-      es: "Monulo, una tienda de iluminación, sigue señalando que los proyectores de atardecer baratos de 20 dólares se recalientan, arrastran cables sueltos y parecen un juguete apagados; el medio Reviewed.com resume su propia prueba con un \"¿Bonito? Sí. ¿Merece la pena? Meh\", mientras Today.com documenta que la estética ha derivado hacia primos más recientes como las lámparas de luna y los proyectores de \"ventana falsa\".",
-      en: "Lighting retailer Monulo keeps flagging that cheap $20 sunset projectors overheat, trail loose cords and look like a toy once switched off; outlet Reviewed.com sums up its own test with a 'Pretty? Yes. Worth it? Eh,' while Today.com documents how the aesthetic has drifted toward newer cousins like moon lamps and 'fake window' projectors.",
+      es: "Reviewed.com resume su propia prueba con la lámpara con un seco \"¿Bonito? Sí. ¿Merece la pena? Meh\", Monulo sigue advirtiendo que los proyectores baratos de 20 dólares se recalientan y acumulan cables sueltos, y Yanko Design documenta un rediseño \"Cyberpunk/Bauhaus\" del aparato, señal de que la estética original sigue generando variantes de pago más cuidadas pese a llevar ya varios años de recorrido.",
+      en: "Reviewed.com sums up its own hands-on test with a dry 'Pretty? Yes. Worth it? Eh,' lighting retailer Monulo keeps warning that cheap $20 sunset projectors overheat and trail loose cords, and Yanko Design covers a 'Cyberpunk/Bauhaus' redesign of the gadget, a sign the original aesthetic keeps spawning pricier, better-built variants even after several years of mileage.",
     },
     query: "sunset projection lamp bedroom decor",
   },
@@ -22,8 +22,8 @@ module.exports.products = [
     name: { es: "Mini proyector LED portátil estilo \"pico projector\"", en: "Mini pico-style LED portable projector" },
     signal: { es: "📈 Tracción creciente", en: "📈 Growing traction" },
     reason: {
-      es: "Un modelo económico de Kmart se agotó en Australia tras extenderse por TikTok e Instagram, BGR documenta que un único vídeo viral del creador Nam Pham acumuló más de 2,3 millones de visualizaciones en su primera semana señalando modelos como el PVO YG300 Pro y el Elephas, y Tom's Guide sigue relatando cómo eligió un mini proyector de 70 dólares para su dormitorio en lugar de un televisor tras verlo en TikTok.",
-      en: "A budget Kmart projector sold out in Australia after spreading across TikTok and Instagram, BGR reports that a single viral video from creator Nam Pham racked up more than 2.3 million views in its first week while spotlighting models like the PVO YG300 Pro and Elephas, and Tom's Guide still describes choosing a $70 mini projector for their bedroom instead of a TV after seeing it on TikTok.",
+      es: "BGR sigue repasando el vídeo viral del creador Nam Pham, que sumó más de 2,3 millones de visualizaciones en su primera semana proyectando una falsa ventana en la pared con modelos como el PVO YG300 Pro y el Elephas; Joe.co.uk describe otro proyector que \"de verdad parece un televisor de 90 pulgadas en la pared\", aunque un análisis de Tek.no advierte que muchos de estos vídeos no revelan la marca exacta del aparato, lo que apunta a contenido patrocinado sin etiquetar correctamente.",
+      en: "BGR keeps revisiting creator Nam Pham's viral video, which racked up more than 2.3 million views in its first week by projecting a fake window onto a bare wall with models like the PVO YG300 Pro and Elephas; Joe.co.uk describes another projector that \"genuinely looks like a 90-inch TV on your wall,\" though a Tek.no review warns many of these videos don't disclose the exact projector brand, pointing to sponsored content going unlabeled.",
     },
     query: "mini LED pico projector portable",
   },
@@ -34,8 +34,8 @@ module.exports.products = [
     name: { es: "Organizador giratorio de 360° para armario y despensa", en: "360° rotating cabinet & pantry organizer" },
     signal: { es: "📈 Tracción creciente", en: "📈 Growing traction" },
     reason: {
-      es: "Apartment Therapy sigue recomendando el organizador giratorio de 3 dólares de Dollar Tree y la versión de 13 dólares de HomeGoods para nevera y armarios, House Digest detalla \"8 formas de usar un lazy susan de Dollar Tree\" para ordenar el desorden de la casa, y el hashtag #lazysusan continúa citado con millones de visualizaciones acumuladas en TikTok.",
-      en: "Apartment Therapy keeps recommending the $3 Dollar Tree rotating organizer and the $13 HomeGoods version for fridges and cabinets, House Digest details '8 ways to use a Dollar Tree lazy Susan' to tame household clutter, and the #lazysusan hashtag is still cited with millions of accumulated views on TikTok.",
+      es: "Fox News sigue destacando un hack de lazy Susan casero calificado de \"revolucionario\", montado con sartenes apilables y canicas por menos de 3 dólares, House Digest documenta un truco con un spinner antiestrés para organizar cajones de cocina, y un listado de Osmoz de septiembre de 2026 sigue incluyendo organizadores giratorios de menos de 25 dólares entre los favoritos recurrentes que TikTok \"no para de recomendar\".",
+      en: "Fox News keeps spotlighting a homemade lazy Susan hack hailed as 'revolutionary,' built from stackable pans and marbles for under $3, House Digest details a fidget-spinner trick for organizing kitchen drawers, and an Osmoz roundup from September 2026 still lists rotating organizers under $25 among the recurring picks TikTok 'won't shut up about.'",
     },
     query: "rotating countertop spice organizer",
   },
@@ -46,8 +46,8 @@ module.exports.products = [
     name: { es: "Gafas de sol retro estilo años 90 (montura rectangular/ovalada)", en: "90s-style retro sunglasses (rectangular/oval frames)" },
     signal: { es: "🔥 Tendencia en alza", en: "🔥 Rising trend" },
     reason: {
-      es: "Paris Select Book confirma que las monturas ovaladas finas siguen siendo la silueta que define el regreso de las gafas de los 90 en 2026, con famosas como Bella Hadid, Hailey Bieber y Taylor Russell citadas en la tendencia, mientras Stylist bautiza las monturas rectangulares que arrasan en TikTok como \"gafas Bayonetta\".",
-      en: "Paris Select Book confirms slim oval frames remain the defining silhouette of the '90s sunglasses revival in 2026, with celebrities like Bella Hadid, Hailey Bieber and Taylor Russell tied to the look, while Stylist nicknames the rectangular frames sweeping TikTok 'Bayonetta glasses.'",
+      es: "Le Specs sitúa las monturas ovaladas finas como la silueta que define el regreso de las gafas de los 90, pero Grazia señala en mayo de 2026 que las monturas XXL oversized están ganando terreno y desplazando a esas versiones diminutas, y un análisis de Sourcy sobre más de 200 vídeos de TikTok concluye que la plataforma revive las siluetas de finales de los 90, aunque con líneas más limpias y lentes más oscuras que el original.",
+      en: "Le Specs names slim oval frames as the defining silhouette of the '90s sunglasses revival, but Grazia reports in May 2026 that oversized XXL frames are gaining ground and crowding out those tiny versions, and a Sourcy analysis of 200+ TikTok videos concludes the platform is reviving late-'90s silhouettes, just with cleaner lines and darker lenses than the original.",
     },
     query: "retro oval sunglasses women",
   },
@@ -58,8 +58,8 @@ module.exports.products = [
     name: { es: "Fiambrera eléctrica calienta-comida sin cable", en: "Cordless electric food warmer lunch box" },
     signal: { es: "📈 Tracción creciente", en: "📈 Growing traction" },
     reason: {
-      es: "AOL y Yahoo siguen explicando qué es una fiambrera eléctrica como \"el aparato de cocina portátil que se calienta en TikTok\", con usuarios publicando vídeos preparando ramen con langostinos, wraps de lechuga con pavo o incluso brownies desde la oficina o el coche, y modelos con batería de 20.000 mAh y calentamiento programado entre los más citados.",
-      en: "AOL and Yahoo keep explaining what an electric lunch box is as 'the portable cooking appliance heating up on TikTok,' with users posting videos cooking shrimp ramen, turkey lettuce wraps or even brownies from the office or the car, and 20,000mAh models with scheduled heating among the most cited.",
+      es: "Yahoo y AOL siguen cubriendo la fiambrera eléctrica Wisakey, rebajada a 50 dólares frente a un precio habitual de 80, que calienta la comida de forma uniforme en entre 45 minutos y una hora; otros modelos listados en Walmart y Newegg ofrecen baterías de entre 9.000 y 27.000 mAh con capacidades de 5,5 a 6,3 tazas, aunque los propios vendedores insisten en que están pensadas para recalentar comida ya preparada, no para cocinar ingredientes crudos.",
+      en: "Yahoo and AOL keep covering the Wisakey Cordless Electric Lunch Box, marked down to $50 from a regular $80, which heats food evenly in 45 minutes to an hour; other models listed on Walmart and Newegg offer batteries ranging from 9,000 to 27,000mAh with 5.5 to 6.3-cup capacities, though sellers themselves stress these are built to reheat already-cooked food, not to cook raw ingredients.",
     },
     query: "cordless electric heated lunch box",
   },
@@ -70,8 +70,8 @@ module.exports.products = [
     name: { es: "Power bank magnético inalámbrico", en: "Magnetic wireless power bank" },
     signal: { es: "🛒 Más de 240.000 unidades vendidas", en: "🛒 240,000+ units sold" },
     reason: {
-      es: "Según el blog de EchoTik, este power bank magnético inalámbrico de la tienda estadounidense XMWUS ha superado las 240.000 unidades vendidas en unos 10 meses, con un único vídeo de un creador que generó 20.000 ventas por sí solo; es una cifra autodeclarada por una empresa de herramientas para vendedores, así que conviene tratarla como no verificada de forma independiente.",
-      en: "According to EchoTik's blog, this magnetic wireless power bank from US seller XMWUS has topped 240,000 units sold in about 10 months, with a single creator video driving 20,000 of those sales on its own; this is a self-reported figure from a seller-tools company, so it's worth treating as unverified independently.",
+      es: "Un artículo del blog de EchoTik titulado \"20,000 Units: How Did This Bestseller Reach The Top 1 On TikTok?\" repite que este power bank magnético de la tienda estadounidense XMWUS ha superado las 240.000 unidades vendidas en unos 10 meses, con un solo vídeo de creador generando 20.000 ventas; la propia página de TikTok Shop de XMWUS y la ficha de EchoTik muestran cifras agregadas de la tienda muy distintas entre sí (más de 330.000 y hasta 815.000), por lo que estos números no son directamente comparables y conviene tratarlos como estimaciones de terceros, no verificadas de forma independiente.",
+      en: "An EchoTik blog post titled '20,000 Units: How Did This Bestseller Reach The Top 1 On TikTok?' repeats that this magnetic power bank from US seller XMWUS has topped 240,000 units sold in about 10 months, with a single creator video driving 20,000 of those sales on its own; XMWUS's own TikTok Shop page and EchoTik's listing show widely different shop-wide totals (upward of 330,000 and as high as 815,000), so these figures aren't directly comparable and are worth treating as third-party estimates, not independently verified.",
     },
     query: "magnetic magsafe wireless power bank",
   },
@@ -82,8 +82,8 @@ module.exports.products = [
     name: { es: "Stick corporal exfoliante de ácido glicólico", en: "Glycolic acid exfoliating body stick" },
     signal: { es: "🔥 Tendencia en alza", en: "🔥 Rising trend" },
     reason: {
-      es: "Woman&Home lo describe como \"el héroe inesperado de la piel en invierno\" de su equipo de belleza, una reseña de Yahoo Life UK tras probarlo durante ocho meses le da 5 sobre 5, y las valoraciones en la web europea de la marca rondan el 4,3 sobre 5 con más de 600 reseñas, mientras The Inkey List sigue vendiéndolo como su stick \"viral en TikTok\" para bultos de queratosis pilar y pelos encarnados.",
-      en: "Woman&Home calls it their beauty team's 'unexpected winter skin hero,' a Yahoo Life UK review after eight months of testing gives it 5 out of 5, and ratings on the brand's EU site sit around 4.3 out of 5 with more than 600 reviews, while The Inkey List keeps marketing it as its 'TikTok viral' stick for keratosis pilaris bumps and ingrown hairs.",
+      es: "Who What Wear lo describe como \"el producto de belleza asequible que todas juramos usar\", una reseña de Metro UK cuenta cómo la autora recurrió a TikTok para ver qué probaban otras personas con queratosis pilar antes de encontrar este stick, y TODAY recoge la advertencia de varios dermatólogos de que, pese a la moda en TikTok de usarlo como desodorante, no mantendrá las axilas secas en días de calor.",
+      en: "Who What Wear calls it 'the affordable beauty product we all swear by,' a Metro UK piece describes how the writer scrolled TikTok to see what others with keratosis pilaris were trying before landing on this stick, and TODAY cites dermatologists warning that despite the TikTok trend of using it as a deodorant, it won't actually keep armpits dry on hot days.",
     },
     query: "glycolic acid exfoliating stick",
   },
@@ -94,8 +94,8 @@ module.exports.products = [
     name: { es: "Aro de luz LED de 18 pulgadas con soporte y trípode para móvil", en: "18-inch LED ring light with phone mount & tripod" },
     signal: { es: "📈 Tracción creciente", en: "📈 Growing traction" },
     reason: {
-      es: "Un ranking de Technobezz de marzo de 2026 señala el Neewer RP19H como el aro de luz mejor valorado para streaming y creación de contenido, y una guía de Logix4u actualizada en octubre de 2026 sigue recomendando aros de 18 pulgadas con soporte de trípode y mando Bluetooth como el montaje más completo para grabar en TikTok.",
-      en: "A March 2026 Technobezz ranking names the Neewer RP19H as the top-rated ring light for streaming and content creation, and a Logix4u guide updated in October 2026 still recommends 18-inch rings with a tripod mount and Bluetooth remote as the most complete TikTok filming setup.",
+      es: "Un ranking de Technobezz de marzo de 2026 vuelve a situar el Neewer RP19H como la mejor opción para streaming y creación de contenido, una guía de Findingdulcinea de enero de 2026 recomienda el Neewer de 18 pulgadas (5.500 lux a 0,5 m) como la mejor opción integral para creadores serios tras probarlo con contenido estilo TikTok, y PopSci incluye en su panel de expertos a una creadora de TikTok con unos 220.000 seguidores que avala los modelos de 18 pulgadas con soporte de trípode.",
+      en: "A March 2026 Technobezz ranking again names the Neewer RP19H the top pick for streaming and content creation, a January 2026 Findingdulcinea guide recommends the 18-inch Neewer (rated at 5,500 lux at 0.5m) as the best all-around option for serious creators after testing it with TikTok-style content, and PopSci's expert panel includes a TikTok creator with roughly 220,000 followers who backs 18-inch models with a tripod mount.",
     },
     query: "18 inch LED ring light tripod",
   },
